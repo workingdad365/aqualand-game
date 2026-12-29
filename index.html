@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aqualand cruise tycoon</title>
+<meta name="claude:search" content="A 3D cruise company tycoon played in portrait on a phone. Buy cruise ships, slot whole cabins, lobbies, engines and lounges into each deck on a tile grid, then send several ships to sea on autopilot. Fuel, energy, supplies, crew and guest ratings decide what each voyage earns.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d6a86">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app">
+  <div id="view"><canvas id="gl"></canvas></div>
+  <div id="labels" aria-hidden="true"></div>
+  <div id="ui">
+    <header id="top"></header>
+    <div id="left" class="rail"></div>
+    <div id="right" class="rail"></div>
+    <div id="bubble" hidden></div>
+    <div id="toasts" role="status" aria-live="polite"></div>
+  </div>
+  <div id="title" hidden></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
